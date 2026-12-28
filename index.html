@@ -1,2 +1,128 @@
+<html lang="ru">
+ <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>С Новым годом!</title>
+    <style>
+      :root {
+        --bg1: #eaf3ff;
+        --bg2: #fff4fb;
+        --card: rgba(255,255,255,0.85);
+        --text: #132433;
+        --accent: #0066ff;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+   background: linear-gradient(135deg, var(--bg1), var(--bg2));
+        color: var(--text);
+        padding: 32px;
+        display: grid;
+        place-items: center;
+        min-height: 100vh;
+      }
+      .card {
+        width: min(900px, 100%);
+        background: var(--card);
+        border: 1px solid rgba(0,0,0,0.06);
+        border-radius: 20px;
+        box-shadow: 0 12px 30px rgba(19, 36, 51, 0.08th);
+        padding: 28px;
+      }
+      header h1 {
+        margin: 0 0 8px;
+        font-size: 34px;
+        letter-spacing: -0.02em;
+      }
+      header p { margin: 0 0 16px; opacity: .85; }
+      .slides { position: relative; }
+      .slide { display: none; }
+      input { display: none; }
+      #s1:checked ~ .slides #slide1,
+      #s2:checked ~ .slides #slide2,
+      #s3:checked ~ .slides #slide3,
+           #s4:checked ~ .slides #slide4 {
+        display: block;
+      }
+      .nav {
+        display: flex;
+        gap: 8px;
+        margin: 16px 0 24px;
+      }
+      .nav label {
+        padding: 8px 12px;
+        border-radius: 999px;
+        cursor: pointer;
+        background: rgba(0,102,255,0.08);
+        user-select: none;
+        font-weight: 600;
+      }
+      .nav label:hover {
+        background: rgba(0,102,255,0.14);
+      }
+      .grid {
+        display: grid;
+        gap: 14px;
+      }
+      .item {
+        border-radius: 16px;
+        padding: 18px;
+        background: rgba(255,255,255,0.9);
+        border: 1px solid rgba(0,0,0,0.06);
+      }
+      .item h2 { margin: 0 0 6px; font-size: 18px; }
+      .item p { margin: 0; opacity: .9; }
+      .footer {
+        margin-top: 24px;
+        padding-top: 18px;
+        border-top: 1px solid rgba(0,0,0,0.08);
+        font-weight: 650;
+      }
+    </style>
+ </head>
+ <body>
+    <div class="card">
+      <header>
+        <h1>С Новым годом!</h1>
+        <p>Наши итоги года — коротко, по-человечески.</p>
+      </header>
+     <div class="nav">
+        <label for="s1">Старт</label>
+        <label for="s2">Отношения</label>
+        <label for="s3">Учёба</label>
+        <label for="s4">Поздравление</label>
+      </div>
+      <input type="radio" name="s" id="s1" checked>
+      <input type="radio" name="s" id="s2">
+      <input type="radio" name="s" id="s3">
+      <input type="radio" name="s" id="s4">
+      <div class="slides">
+        <section class="slide grid" id="slide1">
+          <div class="item">
+            <h2>Как всё началось</h2>
+            <p>Напиши здесь: с какого момента это был твой год.</p>
+          </div>
+          <div class="item">
+            <h2>Отношения</h2>
+            <p> Тут коротко: как вы познакомились, что тебя больше всего тронуло — без лишних деталей.</p>
+          </div>
+          <div class="item">
+            <h2>Учёба</h2>
+            <p> Например: что по питону/ C++ зацепило больше всего, что получалось легко.
 
-test
+</p>
+          </div>
+          <div class="item">
+            <h2>Поздравление</h2>
+            <p>С теплом: пусть в новом году получится то, что ты правда хочешь — шаг за шагом, спокойно, по‑своему.</p>
+          </div>
+        </section>
+      </div>
+      <footer class="footer">
+        С Новым годом — и спасибо, что двигаешься вперёд.
+
+</footer>
+    </div>
+  </body>
+</html>
